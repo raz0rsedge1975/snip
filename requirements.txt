@@ -1,0 +1,10 @@
+mss
+pillow
+pynput
+imageio-ffmpeg
+# optional: Ton bei Videos (Systemton + Mikrofon, WASAPI)
+PyAudioWPatch
+# optional: Screenshot zusaetzlich in die Zwischenablage
+# pywin32
+# nur zum Bauen der exe
+pyinstaller
